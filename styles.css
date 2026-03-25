@@ -184,10 +184,10 @@ button:active {
 }
 
 header {
-  height: calc(100vh-80px);
+  height: calc(100vh - 80px);
 }
 
-header__container {
+.header__container {
   width: 100%;
   max-width: 720px;
   margin: 0 auto;
